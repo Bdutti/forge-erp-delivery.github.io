@@ -1,0 +1,32 @@
+{
+  "version": "1.1.0",
+  "release_date": "2026-06-12",
+  "last_updated": "2026-06-12T14:20:00Z",
+  "status": "stable",
+  "dependencies": {
+    "total": 41,
+    "production": 41,
+    "development": 12
+  },
+  "updated_packages": [
+    "axios@^1.7.7",
+    "lodash@^4.17.21",
+    "lodash-es@^4.17.21",
+    "dompurify@^3.0.9",
+    "uuid@^10.0.0",
+    "mermaid@^10.9.0",
+    "vitest@^2.1.4"
+  ],
+  "security": {
+    "vulnerabilities": 0,
+    "audit_status": "pass",
+    "last_audit": "2026-06-12T14:20:00Z"
+  },
+  "features": [
+    "Interactive dependencies dashboard",
+    "Real-time system monitoring",
+    "Vulnerability tracking",
+    "Audit logs and reports",
+    "Package management visualization"
+  ]
+}
